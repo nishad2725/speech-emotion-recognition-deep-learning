@@ -1,0 +1,11 @@
+pandas
+numpy
+seaborn
+matplotlib
+librosa
+ipython
+kagglehub
+ipykernel
+keras
+tensorflow
+
